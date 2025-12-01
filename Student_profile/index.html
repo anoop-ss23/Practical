@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Student Profile</h1>
+    </header>
+
+    <main class="container">
+        <section class="profile-box">
+            <h2>Student Name: Anoop S</h2>
+            <p>Course: Full Stack Development</p>
+
+            <h3>Skills</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Java</li>
+                <li>SQL</li>
+            </ul>
+
+            <button id="showBtn">Show Profile</button>
+        </section>
+    </main>
+
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span id="closeBtn" class="close">&times;</span>
+            <h2>Student Full Profile</h2>
+            <p><b>Name:</b> Anoop S</p>
+            <p><b>Course:</b> Full Stack Development</p>
+            <p><b>Skills:</b> HTML, CSS, JS, Java, SQL</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
